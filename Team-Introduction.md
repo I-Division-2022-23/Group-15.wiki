@@ -1,4 +1,6 @@
-## Introduction to our team: _Coding Wizards_
+## Introduction to our team: **_Coding Wizards_**
+### Hello, we are Team I-15. We are working on the project "Weed Removal Machine".
+### The following table gives information about our team.
 |Sr no | Name | Photo | Branch | Hobbies |
 |------|------|-------|--------|---------|
-| 1) |Rahul Kulkarni|![WhatsApp Image 2022-12-12 at 21 00 13](https://user-images.githubusercontent.com/120194364/209573248-2b7b9915-0166-4d73-9ede-a9e7061057e2.jpg)|
+| 1) |Rahul Kulkarni| <img src="https://user-images.githubusercontent.com/120194364/207086983-b63b11c0-979e-4267-a4a1-1a97a06bbecc.jpg" width="300"> | Computer Science - Artificial Intelligence| Reading and writing, Watching movies and series|
