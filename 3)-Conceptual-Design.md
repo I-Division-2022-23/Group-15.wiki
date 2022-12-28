@@ -10,6 +10,8 @@ _List of identified functions:_
 | 6)|The blades should be safely covered and should be far from the user|
 
 ## 3.2 Function Tree
+![Screenshot (13)](https://user-images.githubusercontent.com/120194364/209812797-39b2c394-207f-4229-bfbc-447ade16ce65.png)
+
 
 ## 3.3 Morphological Chart
 |Sl no| Subfunctions| Means 1 |  Means 2| Means 3|
