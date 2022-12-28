@@ -13,6 +13,7 @@ _List of identified functions:_
 
 ## 3.3 Morphological Chart
 |Sl no| Subfunctions| Means 1 |  Means 2| Means 3|
+|-----|-------------|---------|---------|--------|
 | 1)| Identifications of weed| Sensors| Manually by user|
 | 2)|Removal of weed| Blades| Cutter | Scythe|
 | 3)|Storage of weed| Pan | Container| Box|
