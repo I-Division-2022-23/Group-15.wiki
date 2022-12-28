@@ -3,3 +3,4 @@ _List of identified functions:_
 | Sl no| Functions|
 |------|----------|
 | 1)| Identification of the weed|
+| 2)|
