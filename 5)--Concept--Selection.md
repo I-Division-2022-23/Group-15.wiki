@@ -21,3 +21,5 @@
 
 
 ## 5.3 Final selected concept:
+
+![image](https://user-images.githubusercontent.com/120194364/209919662-77acfe78-3360-4024-8519-3de024baaa86.png)
