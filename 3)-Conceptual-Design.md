@@ -12,8 +12,12 @@ _List of identified functions:_
 ## 3.2 Function Tree
 ![Screenshot (13)](https://user-images.githubusercontent.com/120194364/209812797-39b2c394-207f-4229-bfbc-447ade16ce65.png)
 
+##  3.3 Function Cluster 
+![Function cluster](https://user-images.githubusercontent.com/120194364/209922253-0ed32a69-4835-4acf-9d45-de42b0d10c5e.png)
 
-## 3.3 Morphological Chart
+
+
+## 3.4 Morphological Chart
 |Sl no| Subfunctions| Means 1 |  Means 2| Means 3|Means 4|
 |-----|-------------|---------|---------|--------|-------|
 | 1)| Identifications of weed|IR Sensors <img src="https://user-images.githubusercontent.com/120098330/209839056-568045bd-2b51-4d65-9a71-99ada7515efa.png" width="200">| UR Sensors <img src="https://user-images.githubusercontent.com/120098330/209836775-36a52493-a0c8-4daa-b59f-41058c90da8b.png" width="200"> |Manually by user <img src="https://user-images.githubusercontent.com/120098330/209855890-48f1657c-80d3-44b9-940e-2515c0c97690.png" width="200">|
